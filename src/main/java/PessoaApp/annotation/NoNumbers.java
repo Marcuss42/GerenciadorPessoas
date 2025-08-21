@@ -10,7 +10,7 @@ import java.lang.annotation.*;
 @Target({ ElementType.FIELD, ElementType.METHOD, ElementType.PARAMETER })
 @Retention(RetentionPolicy.RUNTIME)
 public @interface NoNumbers {
-    String message() default "deve conter apenas letras";
+    String message() default "deve conter apenas letras.";
     Class<?>[] groups() default {};
     Class<? extends Payload>[] payload() default {};
 }
